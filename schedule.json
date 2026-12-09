@@ -1,0 +1,280 @@
+{
+ "days": {
+  "2026-12-01": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING, Store Laptops"
+    },
+    "ETHAN": {
+     "task": "A/V"
+    },
+    "ZACH": {
+     "task": "INTAKE, A/V"
+    }
+   }
+  },
+  "2026-12-02": {
+   "tasks": {
+    "DYLAN": {
+     "task": "Store Laptops"
+    },
+    "ETHAN": {
+     "task": "PULLING, Laptops"
+    },
+    "ZACH": {
+     "task": "INTAKE, Desktops"
+    }
+   }
+  },
+  "2026-12-03": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE, Store Laptops, Networking"
+    },
+    "ETHAN": {
+     "task": "Networking"
+    },
+    "ZACH": {
+     "task": "PULLING, Networking"
+    }
+   }
+  },
+  "2026-12-04": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING, Networking, Laptops"
+    },
+    "ETHAN": {
+     "task": "INTAKE, Laptops"
+    }
+   }
+  },
+  "2026-12-07": {
+   "tasks": {
+    "ETHAN": {
+     "task": "PULLING, Printers + Scanners"
+    },
+    "ZACH": {
+     "task": "INTAKE, Printers + Scanners"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-08": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE, Misc- Consumer Electronics"
+    },
+    "ETHAN": {
+     "task": "Laptops"
+    },
+    "ZACH": {
+     "task": "PULLING, Misc- Consumer Electronics"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-09": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING, Store Laptops"
+    },
+    "ETHAN": {
+     "task": "Priority"
+    },
+    "ZACH": {
+     "task": "INTAKE, Priority"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-10": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE, A/V"
+    },
+    "ETHAN": {
+     "task": "PULLING, A/V"
+    },
+    "ZACH": {
+     "task": "Laptops"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-11": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING, Laptops"
+    },
+    "ETHAN": {
+     "task": "INTAKE, Desktops"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-14": {
+   "tasks": {
+    "ETHAN": {
+     "task": "INTAKE"
+    },
+    "ZACH": {
+     "task": "PULLING"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-15": {
+   "tasks": {
+    "DYLAN": {
+     "task": ""
+    },
+    "ETHAN": {
+     "task": "PULLING"
+    },
+    "ZACH": {
+     "task": "INTAKE"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-16": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE"
+    },
+    "ETHAN": {
+     "task": ""
+    },
+    "ZACH": {
+     "task": "PULLING"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-17": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING"
+    },
+    "ETHAN": {
+     "task": "INTAKE"
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-18": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE"
+    },
+    "ETHAN": {
+     "task": "PULLING"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-21": {
+   "tasks": {
+    "ETHAN": {
+     "task": ""
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-22": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING"
+    },
+    "ETHAN": {
+     "task": "INTAKE"
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-23": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE"
+    },
+    "ETHAN": {
+     "task": "PULLING"
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-24": {
+   "tasks": {},
+   "caddies": 5
+  },
+  "2026-12-25": {
+   "tasks": {},
+   "caddies": 5
+  },
+  "2026-12-28": {
+   "tasks": {
+    "ETHAN": {
+     "task": ""
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-29": {
+   "tasks": {
+    "DYLAN": {
+     "task": "INTAKE"
+    },
+    "ETHAN": {
+     "task": "PULLING"
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-30": {
+   "tasks": {
+    "DYLAN": {
+     "task": "PULLING"
+    },
+    "ETHAN": {
+     "task": "INTAKE"
+    },
+    "ZACH": {
+     "off": true,
+     "task": "OUT"
+    }
+   },
+   "caddies": 5
+  },
+  "2026-12-31": {
+   "tasks": {},
+   "caddies": 5
+  }
+ },
+ "updated": "2026-12-09T21:21:11.655Z",
+ "by": "Dylan"
+}
