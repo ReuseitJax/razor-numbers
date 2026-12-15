@@ -116,10 +116,10 @@
   "2026-12-14": {
    "tasks": {
     "ETHAN": {
-     "task": "INTAKE"
+     "task": "INTAKE, Laptops"
     },
     "ZACH": {
-     "task": "PULLING"
+     "task": "PULLING, Remaining Desktops, Printers and Scanners"
     }
    },
    "caddies": 5
@@ -127,13 +127,13 @@
   "2026-12-15": {
    "tasks": {
     "DYLAN": {
-     "task": ""
+     "task": "PULLING, Printers and Scanners, Networking"
     },
     "ETHAN": {
-     "task": "PULLING"
+     "task": "OUT SICK"
     },
     "ZACH": {
-     "task": "INTAKE"
+     "task": "INTAKE, Laptops"
     }
    },
    "caddies": 5
@@ -141,13 +141,13 @@
   "2026-12-16": {
    "tasks": {
     "DYLAN": {
-     "task": "INTAKE"
+     "task": "INTAKE, Store Laptops"
     },
     "ETHAN": {
-     "task": ""
+     "task": "Laptops"
     },
     "ZACH": {
-     "task": "PULLING"
+     "task": "PULLING, Desktops"
     }
    },
    "caddies": 5
@@ -155,10 +155,11 @@
   "2026-12-17": {
    "tasks": {
     "DYLAN": {
-     "task": "PULLING"
+     "task": "PULLING, INTAKE, Store Material"
     },
     "ETHAN": {
-     "task": "INTAKE"
+     "off": true,
+     "task": "OUT"
     },
     "ZACH": {
      "off": true,
@@ -170,10 +171,11 @@
   "2026-12-18": {
    "tasks": {
     "DYLAN": {
-     "task": "INTAKE"
+     "task": "PULLING, INTAKE, Processors and RAM, Laptops"
     },
     "ETHAN": {
-     "task": "PULLING"
+     "off": true,
+     "task": "OUT"
     }
    },
    "caddies": 5
@@ -181,7 +183,8 @@
   "2026-12-21": {
    "tasks": {
     "ETHAN": {
-     "task": ""
+     "off": true,
+     "task": "OUT"
     },
     "ZACH": {
      "off": true,
@@ -193,10 +196,11 @@
   "2026-12-22": {
    "tasks": {
     "DYLAN": {
-     "task": "PULLING"
+     "task": "PULLING, INTAKE"
     },
     "ETHAN": {
-     "task": "INTAKE"
+     "off": true,
+     "task": "OUT"
     },
     "ZACH": {
      "off": true,
@@ -208,10 +212,11 @@
   "2026-12-23": {
    "tasks": {
     "DYLAN": {
-     "task": "INTAKE"
+     "task": "PULLING, INTAKE"
     },
     "ETHAN": {
-     "task": "PULLING"
+     "off": true,
+     "task": "OUT"
     },
     "ZACH": {
      "off": true,
@@ -231,7 +236,7 @@
   "2026-12-28": {
    "tasks": {
     "ETHAN": {
-     "task": ""
+     "task": "PULLING, INTAKE"
     },
     "ZACH": {
      "off": true,
@@ -275,6 +280,6 @@
    "caddies": 5
   }
  },
- "updated": "2026-12-10T12:01:48.913Z",
+ "updated": "2026-12-15T19:13:13.323Z",
  "by": "Dylan"
 }
